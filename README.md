@@ -1,1 +1,1 @@
-Support and privacy pages for the iOS game Pofu.
+Support and privacy pages for the iOS game Piyu.
